@@ -1,6 +1,7 @@
 The config is fully commented, and should be easily readable
 
-`RealEstate:
+``
+RealEstate:
   Keywords:
     # What is displayed before any chat message
     ChatPrefix: '$f[$6RealEstate$f] '
@@ -116,4 +117,5 @@ The config is fully commented, and should be easily readable
     RestoreAdminClaimsOnly: true
     # This setting lets me know whether rental properties should
       # attempt to save inventories when they are reverted to original state
-    SaveInventory: true`
+    SaveInventory: true
+``
