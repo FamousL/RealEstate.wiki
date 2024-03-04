@@ -1,4 +1,4 @@
-The config is fully commented, and should be easily readable
+The config is fully commented, and should be easily readable. 
 
 ```
 RealEstate:
