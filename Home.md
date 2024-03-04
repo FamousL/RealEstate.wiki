@@ -6,7 +6,7 @@ Credit goes to [EtienneDx](https://github.com/EtienneDx/RealEstate/) for the ori
 
 To install this plugin, simply get the latest release for your version from the [Releases section](https://github.com/FamousL/RealEstate/releases), and add it to  your plugins folder along with the following dependencies. 
 
-This plugin currently depends on [Vault](https://www.spigotmc.org/resources/vault.34315/), and [Essentials](https://essentialsx.net/). There is also a soft dependency (you can choose to use this or not) on [WorldEdit](https://modrinth.com/plugin/worldedit). 
+This plugin currently depends on [Grief Prevention](https://github.com/TechFortress/GriefPrevention), [Vault](https://www.spigotmc.org/resources/vault.34315/), and [Essentials](https://essentialsx.net/). There is also a soft dependency (you can choose to use this or not) on [WorldEdit](https://modrinth.com/plugin/worldedit). 
 
 Once loaded, the plugin will create its own directory with a config.yml file that you can modify to suit your needs.
 
