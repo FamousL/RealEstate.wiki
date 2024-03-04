@@ -11,7 +11,7 @@ This plugin currently depends on [Grief Prevention](https://github.com/TechFortr
 Once loaded, the plugin will create its own directory with a config.yml file that you can modify to suit your needs.
 
 
-#Usage
+# Usage
 Currently there are 3 different usage types: Selling, Renting, and Leasing claims. 
 
 ## Selling
@@ -71,5 +71,5 @@ If successful, the sign will change to look like this:
 To preview the offer, sneak right-click, to accept the offer, a player need only right click to accept the conditions. This will cause the sign to drop.
 
 
-#Configuration options
+# Configuration options
 A full rundown of the configuration is available [here.](https://github.com/EtienneDx/FamousL/wiki/Config)
