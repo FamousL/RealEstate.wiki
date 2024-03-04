@@ -56,6 +56,7 @@ This will only restore admin claims by default, user claims will be left in what
 #### SaveInventory
 This will take every inventory holding block, save its contents into an ender-chest like space (not the buyer's enderchest) for later retrieval by the buyer, and destroy the block (placing that into the same inventory as well). 
 
+A user can retrieve items using /re reclaim. 
 
 
 ## Leasing
