@@ -1,6 +1,6 @@
 The config is fully commented, and should be easily readable
 
-``
+`
 RealEstate:
   Keywords:
     # What is displayed before any chat message
@@ -118,4 +118,4 @@ RealEstate:
     # This setting lets me know whether rental properties should
       # attempt to save inventories when they are reverted to original state
     SaveInventory: true
-``
+`
