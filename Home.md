@@ -43,17 +43,17 @@ and so on...
 
 To preview the offer, sneak right-click, to accept the offer, a player need only right click to accept the conditions. This will cause the sign to drop.
 
-###Rental ending:
+### Rental ending:
 If the configuration is set to use worldedit, the following things will happen (depending on configuration).
 
-####UseWorldEdit
+#### UseWorldEdit
 When rental period ends, restore rental space to how it was when the rental sign was placed (User structures will be removed, ores and other blocks will *NOT* be restored.)
 
-####RestoreAdminClaimsOnly
+#### RestoreAdminClaimsOnly
 This will only restore admin claims by default, user claims will be left in whatever state they happen to be in when rental ends.
 
 
-####SaveInventory
+#### SaveInventory
 This will take every inventory holding block, save its contents into an ender-chest like space (not the buyer's enderchest) for later retrieval by the buyer, and destroy the block (placing that into the same inventory as well). 
 
 
