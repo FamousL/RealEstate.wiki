@@ -31,7 +31,9 @@ To create a rental space, place a sign as follows:
 ![rent sign](https://github.com/FamousL/RealEstate/assets/27971720/8c7d6a52-7246-4a91-a31c-efa0a403112b)
 If successful, the sign will change to look like this:
  
-![2024-03-04_07 23 51](https://github.com/FamousL/RealEstate/assets/27971720/7753d76f-6489-4d0f-a4b0-ac1a42860f5b)
+![2024-03-04_07 23 51](https://github.com/FamousL/RealEstate/assets/27971720/43675038-c5cc-4b25-a8db-c85a433f340a)
+
+
 
 The format for duration is simple, first weeks, then days:
 "1 week 3 days" will result in a total of 10 days
