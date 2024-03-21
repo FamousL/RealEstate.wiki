@@ -75,4 +75,4 @@ To preview the offer, sneak right-click, to accept the offer, a player need only
 
 
 # Configuration options
-A full rundown of the configuration is available [here.](https://github.com/FamousL/wiki/Config)
+A full rundown of the configuration is available [here.](https://github.com/FamousL/RealEstate/wiki/Config)
